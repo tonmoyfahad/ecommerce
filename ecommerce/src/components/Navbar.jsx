@@ -14,7 +14,7 @@ const Navbar = () => {
           className="text-2xl font-bold text-indigo-600 flex items-center gap-2"
         >
           <Store />
-          ShopZone
+          STYLORA
         </Link>
 
         <div className="flex items-center gap-6 font-medium text-gray-700">

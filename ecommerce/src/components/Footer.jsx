@@ -5,7 +5,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-5 text-center">
 
         <h2 className="text-2xl font-bold text-indigo-400">
-          ShopZone
+          STYLORA
         </h2>
 
         <p className="text-gray-400 mt-3">
@@ -13,7 +13,7 @@ const Footer = () => {
         </p>
 
         <p className="text-gray-500 mt-5 text-sm">
-          © 2026 ShopZone. All rights reserved.
+          © 2026 STYLORA. All rights reserved.
         </p>
 
       </div>
